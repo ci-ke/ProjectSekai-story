@@ -1865,7 +1865,16 @@ Saki: I wish I had your sense for decoration.
 Saki: It's nice having a rack you can just put things on! Oh, but if it was too handy, I'd just end up wearing the same things every day...
 
 
-222 7640:5517~ Vintage Style Sofa
+222 7639:7168 read_event_story-188
+
+(Character: Saki Tenma)
+
+Saki: ... Oh, sorry! I was kinda lost in thought there...!
+Saki: Hold on, did I ever tell you about how our solo show went super great?
+Saki: Hehehe, aren't we amazing?♪ We're gonna keep on doing our best, so I hope you'll cheer us on!
+
+
+223 7640:5517~ Vintage Style Sofa
 
 (Character: Ichika Hoshino, Saki Tenma)
 
@@ -1874,7 +1883,7 @@ Saki: It reminds me of the one we made when we were little. Remember, in the par
 Ichika: Right. But all the blankets we used were brightly colored or had patterns, so it wasn't very secret.
 
 
-223 7643:5520~ Vintage Style Sofa
+224 7643:5520~ Vintage Style Sofa
 
 (Character: Saki Tenma, Honami Mochizuki)
 
@@ -1884,7 +1893,7 @@ Saki: He also looked kinda sleepy this morning.
 Honami: Hehe. I imagine he's yawning about as much as you are right now.
 
 
-224 7644:5521~ Vintage Style Sofa
+225 7644:5521~ Vintage Style Sofa
 
 (Character: Saki Tenma, Shiho Hinomori)
 
@@ -1895,7 +1904,7 @@ Shiho: Sure, but remember, this isn't our SEKAI. We'll have to ask first.
 Saki: Of course! I'll make sure to!
 
 
-225 7647:5524~ Vintage Style Sofa
+226 7647:5524~ Vintage Style Sofa
 
 (Character: Saki Tenma, Megurine Luka)
 
@@ -1905,7 +1914,7 @@ Saki: It is♪ I sit on the couch with my family a lot, and there's something so
 Luka: Hehe. Then let's sit right here, as long as you like.
 
 
-226 7652:5529~ Vintage Style Sofa
+227 7652:5529~ Vintage Style Sofa
 
 (Character: Saki Tenma, Hatsune Miku)
 
@@ -1915,7 +1924,7 @@ Saki: True that♪ If only we had a three-person sofa, then we could all sit and
 Miku: That sounds nice, but wouldn't it be hard to chat with three of us in a line?
 
 
-227 8006:7459 Pompompurin's Napping Tree
+228 8006:7459 Pompompurin's Napping Tree
 
 (Character: Saki Tenma)
 
