@@ -1,0 +1,87 @@
+440 Finding the True Ending, Together After Show (event_189)
+
+1 [mc_timeline] mc_ev_shuffle_59_1
+
+(Enter: Rin)
+(Enter: Luka)
+Rin: Alright, I'll go next! Honyo! Honyohonyo!
+Luka: Umm... That was... Oh, I know! Honyo? Honyohonyo!
+An: Hey! Luka, Rin!
+(Enter: Kohane)
+(Enter: An)
+Kohane: Hello!
+Rin: Honyohonyonyo!
+Luka: Honyohonyonyo!
+An: Hm? Honyo?
+Kohane: Oh, wait...? Are you two trying to talk like those aliens?
+An: Aliens...? Oh! The ones from that game Kohane played at the museum?
+Luka: That's right! This is all we've been doing ever since Kohane told us about them.
+An: Huh, I see. So, what were you saying just now?
+Luka: Oh, Rin said, "I'll water the tree for you!" And I replied, "Really? Thank you!"
+Rin: No, you got it all wrong! I said, "Luka, let's go for a walk!"
+Kohane: Hehehe...
+An: Haha! Speaking Honyoese sounds kinda fun! Let's give it a try, Kohane!
+Kohane: Huh? Th-That sounds hard...
+An: Don't worry! I know we'll be fine! After all, we're perfect partners.
+Kohane: Y-Yeah, okay... I'll try my best!
+An: Alright, let's start! Honyonyo! Honyo, honyonyo!
+Kohane: Oh...! Honyo! Honyonyo, honyo!
+Luka: Ooh, seems like it was a success!
+Rin: What did you two say?
+Kohane: Um, I think... "Let's sing together, Kohane!" Is that right?
+An: Correct! And you said, "Yeah! I'm ready whenever!" right?
+Kohane: Hehe. That's right.
+Rin: Wow, you really did it!
+An: Of course Kohane and I did it! Anyway, Kohane, let's sing!
+Kohane: Okay! Hehe. I feel like we'll be more in sync than usual.
+Kohane: Would you two like to join us, too?
+Luka: Me? I'd love to!
+Rin: Me too!
+Kohane: Then, here we go. "drop pop candy"!
+
+
+2 [MUSIC] 15: drop pop candy
+
+3 [MUSIC] 268: Non-breath oblige
+
+4 [mc_timeline] mc_ev_shuffle_59_2
+
+(Enter: Kanade)
+(Enter: Ena)
+(Enter: Mizuki)
+(Enter: Mafuyu)
+(Enter: Miku-N25)
+Mizuki: Wow, I feel so much better after singing!
+Kanade: This has been a nice break.
+Kanade: Thank you for singing with us, Miku.
+Miku (N25): Of course. I'm glad I got to sing with you.
+Mafuyu: Anyway, let's get back to work.
+Luka: Oh, you're leaving already?
+(Enter: Luka)
+Ena: Luka!
+Luka: I came to see what the singing was about, and you're already going? That's too bad.
+Luka: Won't you all stay and chat for a little bit?
+Kanade: Okay. We are here to take a break after all.
+Ena: But what should we talk about?
+Luka: How about the museum? Mafuyu might have a fun story for us.
+Mizuki: Oh, yeah! I wanna hear too!
+Ena: I'm kinda curious too. Those cookies you brought us had those rabbit-eared creatures on them...
+Ena: What were those? The museum's mascots or something?
+Mafuyu: They're aliens from a VR game.
+Mafuyu: They attacked us and even captured two of the girls who were playing with me.
+Kanade: Whoa, sounds kinda intense.
+Mizuki: What happened after that?
+Mafuyu: We made peace with the aliens and got them to release the captives.
+Mafuyu: And then we beat the game together.
+Ena: Oh, good for you.
+Mafuyu: Yes.
+Mizuki: Aww, that sounds so fun. Now I really wanna play too.
+Miku (N25): Same... I want to see this museum now.
+Ena: Hmm... Then, wanna go when it's less crowded?
+Kanade: That's a good idea... I should be able to enjoy all the non-VR exhibits, too.
+Mizuki: Really?! Yay!
+Luka: Rin and Len would also probably like it if you invited them.
+Mizuki: Oh, nice! When we go, Mafuyu, you can guide us♪
+Mafuyu: Okay.
+Ena: So, what other booths did they have?
+Mafuyu: There was a maze, a mini-concert...
