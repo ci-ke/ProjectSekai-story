@@ -2154,7 +2154,29 @@ Toya: That's true. Insightful advice as always, Miku.
 Miku: Hehe. If you do decide to cook something, feel free to ask me to help.
 
 
-253 8008:7461 Pochacco's Street Wall
+253 7818:7271 Christmas Sleigh
+
+(Character: Toya Aoyagi)
+
+Toya: Are you preparing to bring presents to people?
+Toya: No, I suppose I shouldn't pry. I hope that your gifts find their way to the people they're intended for.
+
+
+254 7841:7294 Christmas Tree
+
+(Character: Kohane Azusawa, An Shiraishi, Akito Shinonome, Toya Aoyagi)
+
+An: Hey there! We're here to hang out! Aaand...
+Everyone: Merry Christmas!
+Kohane: I wasn't expecting to see such an amazing Christmas tree here in SEKAI!
+Toya: We'll have to decorate MEIKO's cafe as well. We can't let ourselves be shown up.
+Akito: That reminds me, KAITO was saying something about putting lights up on his DJ booth. Was he serious about that?
+An: Probably. We had some lights at home nobody was using, so I gave them to him already.
+Toya: A festive DJ booth will be a sight to see.
+Kohane: Yes, I'm looking forward to it.
+
+
+255 8008:7461 Pochacco's Street Wall
 
 (Character: Toya Aoyagi)
 

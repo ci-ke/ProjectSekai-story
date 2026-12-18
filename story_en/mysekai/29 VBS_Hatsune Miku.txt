@@ -1759,7 +1759,27 @@ Toya: That's true. Insightful advice as always, Miku.
 Miku: Hehe. If you do decide to cook something, feel free to ask me to help.
 
 
-205 8013:7466 Hello Kitty's Piano
+205 7831:7284 Christmas Presents
+
+(Character: Hatsune Miku)
+
+Miku: We're getting ready for Christmas on our end, too. MEIKO's planning up a storm for the party menu.
+Miku: What do you like to eat on Christmas, by the way? Maybe it'll help MEIKO decide.
+
+
+206 7842:7295 Christmas Tree
+
+(Character: Hatsune Miku, Kagamine Len, MEIKO)
+
+Len: Aw, how nice. I wish we had a giant Christmas tree like this in our SEKAI.
+Miku: But we don't have any trees at all in our SEKAI except the one in the plaza. And it doesn't really feel right to use that one.
+MEIKO: That's true. If you want a tree as big as this one, I suppose we could paint one on a wall... Or maybe decorate a building like a Christmas tree?
+Miku: Decorate a building? That sounds really hard.
+Len: But it would be super fun! Let's go back right now and ask everyone about it!
+MEIKO: Hehe, okay then. Just be careful not to overdo it.
+
+
+207 8013:7466 Hello Kitty's Piano
 
 (Character: Hatsune Miku)
 

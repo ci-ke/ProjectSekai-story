@@ -1954,7 +1954,26 @@ Emu: Really?! I'm happy and having fun talking with you!　
 Miku & Emu: Hehehe☆
 
 
-234 8009:7462 Cinnamoroll's Cafe Table
+234 7820:7273 Christmas Sleigh
+
+(Character: Emu Otori)
+
+Emu: Wow, so many presents! Where are you going to deliver all these?
+
+
+235 7843:7296 Christmas Tree
+
+(Character: Tsukasa Tenma, Emu Otori, Nene Kusanagi, Rui Kamishiro)
+
+Tsukasa: What a remarkable tree! You're fully prepared for Christmas, I see!
+Nene: I'm kind of surprised to see one so decked out. We get a roast chicken every year at my house, but we haven't put up a Christmas tree in years, I think.
+Emu: Aw, really?! If we ask at my house, they make all the trees in the yard all sparkly and pretty for us!
+Nene: All of them...?
+Rui: It's not terribly uncommon for houses to decorate their yards with Christmas lights, is it?
+Tsukasa: Maybe not, but I expect it's on a different scale entirely...
+
+
+236 8009:7462 Cinnamoroll's Cafe Table
 
 (Character: Emu Otori)
 
