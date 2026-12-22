@@ -2029,7 +2029,29 @@ Rui: And the audience could move to different areas along with the cast, immersi
 Miku: Whoa...! That sounds super fun! Now I really want to do a show like that♪
 
 
-243 7822:7275 Christmas Presents
+243 7762:7215 Cozy Hot Springs Outdoor Bath
+
+(Character: Rui Kamishiro)
+
+Rui: A fine open-air bath. If your SEKAI was open to tourists, this would surely attract visitors.
+
+
+244 7763:7216 Cozy Hot Springs Boiled Eggs
+
+(Character: Rui Kamishiro)
+
+Rui: It's often said that cooking is science. The preparation of a hot spring egg, which uses heat to denature the proteins, is a prime example.
+
+
+245 7764:7217 Cozy Hot Springs Fruit Milk
+
+(Character: Rui Kamishiro)
+
+Rui: Fruit milk, eh. If it's "fruit" milk, it shouldn't contain any vegetables...
+Rui: Oh, pay me no mind. I'm just talking to myself.
+
+
+246 7822:7275 Christmas Presents
 
 (Character: Rui Kamishiro)
 
@@ -2037,7 +2059,7 @@ Rui: Are these Christmas presents? This is quite a stockpile.
 Rui: If you need any help delivering them, you ought to ask Tsukasa. He has experience as Santa Claus, you see. I'm sure he'll be happy to tell you all about it as he assists you.
 
 
-244 7843:7296 Christmas Tree
+247 7843:7296 Christmas Tree
 
 (Character: Tsukasa Tenma, Emu Otori, Nene Kusanagi, Rui Kamishiro)
 

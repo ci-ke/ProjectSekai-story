@@ -2020,7 +2020,31 @@ Miku: Far beyond what we could imagine.
 MEIKO: Hehe. You got that right.
 
 
-239 7833:7286 Christmas Presents
+239 7795:7248 Cozy Hot Springs Outdoor Bath
+
+(Character: MEIKO)
+
+MEIKO: I never thought I'd get to see such an impressive open-air bath.
+MEIKO: It must have been so much work to make this. I hope you can warm up and soak away all that fatigue.
+
+
+240 7796:7249 Cozy Hot Springs Boiled Eggs
+
+(Character: MEIKO)
+
+MEIKO: You can make "hot spring" eggs in any pot, really... But if you have an actual hot spring, I can understand wanting to make them in here.
+MEIKO: Hehe, I'm sure they'll be delicious. I can hardly wait.
+
+
+241 7797:7250 Cozy Hot Springs Barrel Tub
+
+(Character: MEIKO)
+
+MEIKO: Oh, I've never seen a bathtub that looks quite so much like a bucket.
+MEIKO: I can smell the nice scent of the wood, too. This seems very relaxing.
+
+
+242 7833:7286 Christmas Presents
 
 (Character: MEIKO)
 
@@ -2029,7 +2053,7 @@ MEIKO: I've been working on my menu for this year's party, myself. We've got a l
 MEIKO: Though...compared to the MEIKO I met from another SEKAI a while ago, it's basically nothing.
 
 
-240 7842:7295 Christmas Tree
+243 7842:7295 Christmas Tree
 
 (Character: Hatsune Miku, Kagamine Len, MEIKO)
 

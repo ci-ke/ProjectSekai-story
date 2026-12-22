@@ -1930,7 +1930,30 @@ Kanade: Miku...
 Kanade: Yeah... You're right.
 
 
-228 7823:7276 Christmas Presents
+228 7765:7218 Cozy Hot Springs Outdoor Bath
+
+(Character: Kanade Yoisaki)
+
+Kanade: A hot spring... I don't like the smell of sulfur baths, but this one doesn't seem like that.
+
+
+229 7766:7219 Cozy Hot Springs Footbath
+
+(Character: Kanade Yoisaki)
+
+Kanade: Can we use this footbath, too?
+Kanade: We can? I see. I've never used one before, but I'd like to give it a try.
+
+
+230 7767:7220 Cozy Hot Springs Fruit Milk
+
+(Character: Kanade Yoisaki)
+
+Kanade: I feel like it's been a while since I saw milk in a bottle like this.
+Kanade: I was never any good at opening these. I'd think I'd gotten it open, but I just peeled part of the top off... That kind of thing happened a lot.
+
+
+231 7823:7276 Christmas Presents
 
 (Character: Kanade Yoisaki)
 
@@ -1938,7 +1961,7 @@ Kanade: What are all these presents? Today's not your birthday, is it?
 Kanade: Huh? Christmas? Oh... Mizuki did say we should hold a party.
 
 
-229 7845:7298 Christmas Tree
+232 7845:7298 Christmas Tree
 
 (Character: Kanade Yoisaki, Mafuyu Asahina, Ena Shinonome, Mizuki Akiyama)
 

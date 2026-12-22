@@ -1759,7 +1759,31 @@ Toya: That's true. Insightful advice as always, Miku.
 Miku: Hehe. If you do decide to cook something, feel free to ask me to help.
 
 
-205 7831:7284 Christmas Presents
+205 7789:7242 Cozy Hot Springs Outdoor Bath
+
+(Character: Hatsune Miku)
+
+Miku: I've been wondering, but people don't use open-air baths when it's really cold out, do they?
+Miku: You'd be so cold before you got in, and then it'd be even harder to get back out once you were warmed up.
+
+
+206 7790:7243 Cozy Hot Springs Footbath
+
+(Character: Hatsune Miku)
+
+Miku: Huh. So this is a bath just for your feet?
+Miku: I thought it was a bath for little animals to use.
+
+
+207 7791:7244 Cozy Hot Springs Barrel Tub
+
+(Character: Hatsune Miku)
+
+Miku: Come to think of it, aren't there bathtubs shaped like this that are heated from below?
+Miku: Yeah, it's called a Goemon bath. I don't like narrow spaces, so I'd prefer a bigger pot where I can stretch my legs.
+
+
+208 7831:7284 Christmas Presents
 
 (Character: Hatsune Miku)
 
@@ -1767,7 +1791,7 @@ Miku: We're getting ready for Christmas on our end, too. MEIKO's planning up a s
 Miku: What do you like to eat on Christmas, by the way? Maybe it'll help MEIKO decide.
 
 
-206 7842:7295 Christmas Tree
+209 7842:7295 Christmas Tree
 
 (Character: Hatsune Miku, Kagamine Len, MEIKO)
 
@@ -1779,7 +1803,7 @@ Len: But it would be super fun! Let's go back right now and ask everyone about i
 MEIKO: Hehe, okay then. Just be careful not to overdo it.
 
 
-207 8013:7466 Hello Kitty's Piano
+210 8013:7466 Hello Kitty's Piano
 
 (Character: Hatsune Miku)
 

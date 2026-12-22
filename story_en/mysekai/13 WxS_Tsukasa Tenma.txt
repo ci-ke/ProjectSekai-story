@@ -2019,7 +2019,30 @@ Tsukasa: I see, so that's what you were doing.
 Tsukasa: (She just told me it was a secret right to my face... Okay, Tsukasa. You heard nothing!)
 
 
-241 7819:7272 Christmas Sleigh
+241 7753:7206 Cozy Hot Springs Outdoor Bath
+
+(Character: Tsukasa Tenma)
+
+Tsukasa: A-An open-air baaaaath?!
+Tsukasa: Do you intend to turn your SEKAI into your very own hot spring inn?! Be sure to tell me if you do! I'll liven the place up with a dinner show or three!
+
+
+242 7754:7207 Cozy Hot Springs Footbath
+
+(Character: Tsukasa Tenma)
+
+Tsukasa: Oh, a footbath. I'm sure they're particularly nice in cold weather.
+
+
+243 7755:7208 Cozy Hot Springs Fruit Milk
+
+(Character: Tsukasa Tenma)
+
+Tsukasa: Oho! Bottled milk! You have fine taste! Nothing is better for a bracing drink after a bath.
+Tsukasa: In fact, I believe I'll have one myself after my bath tonight!
+
+
+244 7819:7272 Christmas Sleigh
 
 (Character: Tsukasa Tenma)
 
@@ -2027,7 +2050,7 @@ Tsukasa: This is quite a stash of presents. Will you be off to deliver these?
 Tsukasa: Let me know if you need a helping hand. I've played Santa before, you know. I'm well acquainted with giving out presents!
 
 
-242 7843:7296 Christmas Tree
+245 7843:7296 Christmas Tree
 
 (Character: Tsukasa Tenma, Emu Otori, Nene Kusanagi, Rui Kamishiro)
 

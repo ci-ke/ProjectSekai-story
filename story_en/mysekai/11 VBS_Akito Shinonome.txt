@@ -2069,7 +2069,31 @@ Miku: You said you were coming here to practice, and we haven't seen you since. 
 Akito: Oh, right... I wasn't practicing that hard, but I gotta head back if there are pancakes to eat.
 
 
-244 7817:7270 Christmas Presents
+244 7747:7200 Cozy Hot Springs Outdoor Bath
+
+(Character: Akito Shinonome)
+
+Akito: An outdoor bath? You just make anything you want, huh...
+Akito: Don't get so comfortable in there you boil yourself.
+
+
+245 7748:7201 Cozy Hot Springs Barrel Tub
+
+(Character: Akito Shinonome)
+
+Akito: Oh yeah, you see barrel baths like this sometimes.
+Akito: They remind me too much of pickling casks. I don't see the appeal.
+
+
+246 7749:7202 Cozy Hot Springs Fruit Milk
+
+(Character: Akito Shinonome)
+
+Akito: Fruit milk is tasty, huh. I think a sports drink is probably better for you after a bath, but...
+Akito: What's with that look? What's wrong with liking fruit milk?
+
+
+247 7817:7270 Christmas Presents
 
 (Character: Akito Shinonome)
 
@@ -2077,7 +2101,7 @@ Akito: Are these presents for Christmas? I don't know who they're for, but if Le
 Akito: If he gets pushy about it, just tell him we've got presents for him or something and brush him off.
 
 
-245 7841:7294 Christmas Tree
+248 7841:7294 Christmas Tree
 
 (Character: Kohane Azusawa, An Shiraishi, Akito Shinonome, Toya Aoyagi)
 

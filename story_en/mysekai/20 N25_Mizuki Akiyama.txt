@@ -1979,7 +1979,31 @@ Miku: But... Getting to come here with all of you makes me happy.
 Mizuki: Hahaha! I feel the same way.
 
 
-229 7826:7279 Christmas Sleigh
+229 7774:7227 Cozy Hot Springs Outdoor Bath
+
+(Character: Mizuki Akiyama)
+
+Mizuki: O-Oh, wow... You've worked your way up to open-air baths...
+Mizuki: Have you already been in there? How was it? I'm so curious!
+
+
+230 7775:7228 Cozy Hot Springs Boiled Eggs
+
+(Character: Mizuki Akiyama)
+
+Mizuki: Oh hey, hot spring eggs! They only make them this way at hot spring resorts!
+Mizuki: That's so neat. I'd love to have one right out of the water... But I feel like I'd definitely burn my tongue.
+
+
+231 7776:7229 Cozy Hot Springs Barrel Tub
+
+(Character: Mizuki Akiyama)
+
+Mizuki: Ooh, smell that nice woody smell!
+Mizuki: I hear wooden bathtubs like this are a pain to keep in good condition, but I'm jealous of anyone who gets to enjoy this smell all the time.
+
+
+232 7826:7279 Christmas Sleigh
 
 (Character: Mizuki Akiyama)
 
@@ -1988,7 +2012,7 @@ Mizuki: Don't tell me you're actually Santa?
 Mizuki: I've been super good all year, you know. You'll find my name riiight at the top of your "nice" list... Just kidding!
 
 
-230 7845:7298 Christmas Tree
+233 7845:7298 Christmas Tree
 
 (Character: Kanade Yoisaki, Mafuyu Asahina, Ena Shinonome, Mizuki Akiyama)
 
@@ -1999,7 +2023,7 @@ Mafuyu: You were just sending us tons of pictures of the limited-edition cake yo
 Ena: That's different! I wasn't happy about Christmas, I was happy about the cake!
 
 
-231 7846:7299 Christmas Tree
+234 7846:7299 Christmas Tree
 
 (Character: Mizuki Akiyama, Hatsune Miku)
 

@@ -1996,14 +1996,37 @@ Miku: Every time I'm here, there's something new and interesting, so I still hav
 Minori: I know exactly what you mean! It's so exciting to think about what I might discover today♪
 
 
-229 7811:7264 Christmas Sleigh
+229 7729:7182 Cozy Hot Springs Outdoor Bath
+
+(Character: Minori Hanasato)
+
+Minori: Th...Th-Th-There's an open-air bath?!
+Minori: Having an open-air bath at your house is so amazing! If we had one, I think my dad would cry happy tears!
+
+
+230 7730:7183 Cozy Hot Springs Barrel Tub
+
+(Character: Minori Hanasato)
+
+Minori: It's nice enough already having a hot spring, but having unique baths like this is even more fun.
+
+
+231 7731:7184 Cozy Hot Springs Fruit Milk
+
+(Character: Minori Hanasato)
+
+Minori: Oh, you have fruit milk! Having a nice soak at a traditional inn or a public bath just makes you want to have one of these.
+Minori: A field trip's not over until you get home, and a hot spring soak's not over until you've had your fruit milk!
+
+
+232 7811:7264 Christmas Sleigh
 
 (Character: Minori Hanasato)
 
 Minori: There's a bunch of presents on this sleigh. Do you have some reindeer to pull it, too?
 
 
-230 7839:7292 Christmas Tree
+233 7839:7292 Christmas Tree
 
 (Character: Minori Hanasato, Haruka Kiritani, Airi Momoi, Shizuku Hinomori)
 

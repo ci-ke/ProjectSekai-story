@@ -1911,7 +1911,31 @@ Miku: That's right. That's why we should recharge here, so we can get back out t
 Airi: You're right!
 
 
-228 7813:7266 Christmas Sleigh
+228 7735:7188 Cozy Hot Springs Outdoor Bath
+
+(Character: Airi Momoi)
+
+Airi: Oh, an open-air bath! SEKAI or no, I can't help but envy such a luxurious bath.
+
+
+229 7736:7189 Cozy Hot Springs Footbath
+
+(Character: Airi Momoi)
+
+Airi: A footbath? That's nice. Warming up your toes makes your whole body feel nice and toasty.
+Airi: I really recommend giving yourself a massage while you use it. If you'd like, I can show you the best way to do it.
+
+
+230 7737:7190 Cozy Hot Springs Fruit Milk
+
+(Character: Airi Momoi)
+
+Airi: Bottled drinks like this are kind of nostalgic, aren't they? It reminds me of the big public bathhouse my family used to go to when I was little.
+Airi: Have you ever seen the vending machines they have in those bathhouses? You press the number for a drink, and the arm in the machine grabs the one you picked!
+Airi: I can't really explain why, but those always excited me. I really liked them.
+
+
+231 7813:7266 Christmas Sleigh
 
 (Character: Airi Momoi)
 
@@ -1920,7 +1944,7 @@ Airi: And I don't see any reindeer to pull it either... Don't tell me you plan t
 Airi: Well, I don't know where you're bringing it, but don't strain yourself. You deserve a merry Christmas too.
 
 
-229 7839:7292 Christmas Tree
+232 7839:7292 Christmas Tree
 
 (Character: Minori Hanasato, Haruka Kiritani, Airi Momoi, Shizuku Hinomori)
 
@@ -1933,7 +1957,7 @@ Minori: Oh, right! Okay, let's do it. Ready, and!
 Everyone: Merry Christmas!
 
 
-230 8007:7460 My Melody's Lovely Sofa
+233 8007:7460 My Melody's Lovely Sofa
 
 (Character: Airi Momoi)
 

@@ -1,0 +1,72 @@
+446 Shiho's Birthday Show 2027
+
+1 [mc_timeline] mc_bd_2026shiho_1
+
+(Enter: Shiho)
+Shiho: They said to wait here while they get party stuff ready...
+Shiho: But it feels like it's taking a while. Are they planning something big?
+(Enter: Ichika)
+(Enter: Saki)
+Saki: Thanks for waiting, Shiho!
+(Enter: Honami)
+(Enter: Rin)
+Honami: Sorry to take so long. It's going to be a bit longer, so we thought to come give you a briefing in advance.
+Shiho: A briefing?
+Rin: Yup! The plan was to put on a special show for you today...
+Rin: But we wanted to make it extra special, so we brainstormed! And came up with...
+Rin: The Special Happy Birthday Shih Show Super Birthday Plan☆
+Shiho: Long, much?
+Saki: The vibes are key with this stuff!
+Shiho: Yeah, alright. So, what's this birthday plan all about?
+Ichika: Instead of just putting on a show, we'll have you pick people to play a song up through the first chorus.
+Shiho: You want me to pick who plays?
+Rin: Yup, exactly! Like... You could pick Ichi, MEIKO and Luka to play as a group of three!
+Honami: Right. So, preparing all the necessary instruments and getting everyone warmed up is taking a while.
+Shiho: Huh... That's a cool idea.
+Shiho: Can I include myself?
+Ichika: Huh?
+Shiho: I figure if I'm watching you guys play, I'll probably start itching to join in.
+Saki: Hahaha, that's so Shiho!
+Rin: Of course you can play, Shih! I bet it'll be more fun that way♪
+Ichika: We can't afford to slack off here.
+Shiho: Actually, if that's what we're doing, I might wanna warm up too.
+Shiho: Would you guys be down to join me for a song?
+Saki: Totally! We're already all set♪
+Rin: Yeah, me too! I'm ready to go!
+Shiho: Great. Then, let's do this. Here we go!
+
+
+2 [MUSIC] 383: purpose
+
+3 [mc_timeline] mc_bd_2026shiho_2
+
+(Enter: Honami)
+(Enter: Saki)
+(Enter: Shiho)
+(Enter: Rin)
+(Enter: Ichika)
+Rin: Hey! Look at everybody out there!
+Honami: Maybe they're here to wish Shiho a happy birthday.
+Shiho: Wait, really?
+Saki: Oh, oh, since they're here, let's all say happy birthday together!
+Ichika: Does that sound good to all of you?
+Ichika: I'll take that as a yes. In that case, here we go...!
+Ichika: Happy birthday, Shiho.
+Saki: Happy birthday!
+Honami: Happy birthday!
+Rin: Happy birthday!
+Shiho: All of you...
+Shiho: I didn't expect to hear so many birthday wishes before the party even started.
+Shiho: But... Thanks. It feels really nice.
+Rin: You're totally putting yourself out there, Shih!
+Shiho: You guys wished me a happy birthday, so of course I'd thank you.
+Honami: Now, shall we start heading over? Everyone should be ready right about now.
+Saki: Alright, let's make this the most awesome day ever with our Special Happy Birthday Shiho Show Super Birthday Plan☆
+Shiho: Still long...
+Shiho: Thank you all again for wishing me a happy birthday.
+Shiho: Come listen to us again. We'll be sure to bring you the best sound ever.
+Shiho: Okay, we'll see you later.
+Saki: See you later. Bye bye!
+Rin: See you later. Bye bye!
+Ichika: See you later. Bye bye!
+Honami: See you later. Bye bye!

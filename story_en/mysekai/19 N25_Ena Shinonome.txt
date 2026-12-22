@@ -1926,7 +1926,31 @@ Miku: Do you like this SEKAI too, Ena...?
 Ena: It's pretty nice. Maybe I'll bring my sketchbook sometime and draw something.
 
 
-223 7825:7278 Christmas Sleigh
+223 7771:7224 Cozy Hot Springs Outdoor Bath
+
+(Character: Ena Shinonome)
+
+Ena: Whoa, an open-air bath?! And it's a really legit one, too.
+Ena: Yeah, it's amazing, but where is the water coming from...? Well, I guess it's not worth worrying about in SEKAI.
+
+
+224 7772:7225 Cozy Hot Springs Footbath
+
+(Character: Ena Shinonome)
+
+Ena: Oh, you have a footbath! Can we use it too?
+Ena: Wait, we actually can? Then don't mind if I do.
+
+
+225 7773:7226 Cozy Hot Springs Fruit Milk
+
+(Character: Ena Shinonome)
+
+Ena: Oh yeah, these bottled drinks. I had these when I was little.
+Ena: I don't drink them much anymore. I figure it can't be low-calorie... Not that I care about that.
+
+
+226 7825:7278 Christmas Sleigh
 
 (Character: Ena Shinonome)
 
@@ -1934,7 +1958,7 @@ Ena: This sleigh is pretty well-made, but it's just decoration, right?
 Ena: Of course it is. It's not like you're Santa and you're going to use this to deliver presents or anything.
 
 
-224 7845:7298 Christmas Tree
+227 7845:7298 Christmas Tree
 
 (Character: Kanade Yoisaki, Mafuyu Asahina, Ena Shinonome, Mizuki Akiyama)
 
@@ -1945,7 +1969,7 @@ Mafuyu: You were just sending us tons of pictures of the limited-edition cake yo
 Ena: That's different! I wasn't happy about Christmas, I was happy about the cake!
 
 
-225 8010:7463 KUROMI's Floor Cushion
+228 8010:7463 KUROMI's Floor Cushion
 
 (Character: Ena Shinonome)
 

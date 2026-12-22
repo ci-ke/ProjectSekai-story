@@ -1965,7 +1965,31 @@ Miku: But... Getting to come here with all of you makes me happy.
 Mizuki: Hahaha! I feel the same way.
 
 
-232 7836:7289 Christmas Sleigh
+232 7804:7257 Cozy Hot Springs Outdoor Bath
+
+(Character: Hatsune Miku)
+
+Miku: At first, I thought this was just a warm pond with no fish in it. Then Mafuyu told me it's called an open-air bath.
+Miku: If it's a bath, it makes sense there are no fish.
+
+
+233 7805:7258 Cozy Hot Springs Footbath
+
+(Character: Hatsune Miku)
+
+Miku: I wondered why this bath was so small, but I guess it's just for your feet.
+Miku: Hehe. That sounds nice...
+
+
+234 7806:7259 Cozy Hot Springs Fruit Milk
+
+(Character: Hatsune Miku)
+
+Miku: Kanade said it's hard to open the lids on these glass bottles.
+Miku: I wonder if I can do it...
+
+
+235 7836:7289 Christmas Sleigh
 
 (Character: Hatsune Miku)
 
@@ -1973,7 +1997,7 @@ Miku: Are you having a Christmas party? We're having one in our SEKAI.
 Miku: It's always so quiet there, but soon it will be so lively... I like seeing Mafuyu and the others smiling and having fun.
 
 
-233 7846:7299 Christmas Tree
+236 7846:7299 Christmas Tree
 
 (Character: Mizuki Akiyama, Hatsune Miku)
 
@@ -1984,7 +2008,7 @@ Miku: Are there lots of these in the place where you and the others live, Mizuki
 Mizuki: Yeah, there are tons! We'll show you some more later.
 
 
-234 8015:7468 Hello Kitty's Piano
+237 8015:7468 Hello Kitty's Piano
 
 (Character: Hatsune Miku)
 

@@ -1963,7 +1963,30 @@ Miku: Maybe so...
 Miku: (I hope this SEKAI stays just like this.)
 
 
-243 7828:7281 Christmas Presents
+243 7780:7233 Cozy Hot Springs Outdoor Bath
+
+(Character: Megurine Luka)
+
+Luka: Bathing outdoors must feel so nice and liberating.
+
+
+244 7781:7234 Cozy Hot Springs Boiled Eggs
+
+(Character: Megurine Luka)
+
+Luka: Oh, these are those gooey boiled eggs made in a hot spring. They're called hot spring eggs, yes?
+Luka: Honami explained to me once that they get this way because the white and the yolk set at different temperatures.
+Luka: I hadn't seen one in person until just now, so I'm happy to see it for real.
+
+
+245 7782:7235 Cozy Hot Springs Barrel Tub
+
+(Character: Megurine Luka)
+
+Luka: Is this also a bath? It looks like a wooden basin built to a huge scale.
+
+
+246 7828:7281 Christmas Presents
 
 (Character: Megurine Luka)
 
@@ -1971,7 +1994,7 @@ Luka: Oh? Look at all these presents.
 Luka: Hehe. I'm sure you put a lot of thought into each one. It almost makes me envy the people they're meant for.
 
 
-244 7838:7291 Christmas Tree
+247 7838:7291 Christmas Tree
 
 (Character: Hatsune Miku, Megurine Luka)
 

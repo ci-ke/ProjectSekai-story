@@ -1,0 +1,82 @@
+441 This Story Continues With Hope After Show (event_190)
+
+1 [mc_timeline] mc_ev_idol_24_1
+
+(Enter: Miku-MMJ)
+(Enter: KAITO)
+(Enter: Len)
+Len: Alright, why don't we practice that again?
+Len: Congratulations on advancing to the Lumina Grand Prix's final stage!
+Miku (MMJ): Congratulations!
+KAITO: Congratulations!
+KAITO: The song will start here, and Rin and the others will run up from the seats... Okay. I think we're all set.
+Miku (MMJ): I can't wait to do our show! Oh... It's almost time, so let's go get them.
+Len: In that case, I'll check over the stage one last time.
+KAITO: Sounds good. Then, we'll go get them now.
+Miku (MMJ): Right. We'll be right back!
+(Exit: Miku-MMJ)
+(Exit: KAITO)
+Len: I'm done checking the lights, so that just leaves... Huh?
+Minori: Len!
+(Enter: Minori)
+(Enter: Haruka)
+(Enter: Airi)
+(Enter: Shizuku)
+Len: You guys...! What are you all doing here?
+Haruka: We've been practicing by the flower field since this morning in preparation for the final stage.
+Airi: We didn't say anything since you guys were prepping the stage, but... Maybe we should've been a bit more alert.
+Len: No, that's okay. I'm sure those two will realize and be back soon.
+Len: By the way, how long have you all been practicing for?
+Shizuku: We gathered at 5:30 in the morning. We decided to train a little more than usual.
+Len: You got here that early...? You all seem really motivated.
+Haruka: Yeah. We want to keep getting better and better.
+Haruka: That event reminded us of how hard it is to spread hope... And of the joy of succeeding.
+Haruka: So, we want to become better and learn how to overcome any obstacle.
+Haruka: Plus, seeing us advance through the final stage might give those kids more hope.
+Len: You're always so focused, Haruka. It's like you're constantly gazing at the star of hope.
+Minori: Yeah...! That's the thing, Len!
+Minori: Haruka's cool in countless ways, but her earnest eyes are definitely my favorite!
+Haruka: Minori?
+Minori: The world's most beautiful gaze that always believes in a better tomorrow, grabs our hearts and...
+Airi: Alright, cool your jets.
+Len: Hehe. But I really understand what you mean, Minori.
+Haruka: Huh?
+Len: Seeing the focus in your eyes makes me want to try as hard as you do, Haruka.
+Len: I'm sure you've been able to spread hope to lots of people like that.
+Haruka: Thanks, Len...
+Haruka: I want to keep doing my best for everyone who feels that way.
+Haruka: Anyway, Len. We still have time before the show, right?
+Len: Huh? Yeah. We have time, but...
+Haruka: If it's alright, I'd like to perform a song. I really want to sing right now.
+Len: Yeah, of course!
+Shizuku: Let's all sing together.
+Haruka: Thank you all.
+Haruka: Okay, here we go. "Polar Star".
+
+
+2 [MUSIC] 610: Polar Star
+
+3 [mc_timeline] mc_ev_idol_24_2
+
+(Enter: Airi)
+(Enter: Minori)
+(Enter: Haruka)
+(Enter: Len)
+(Enter: Shizuku)
+Haruka: Thanks, everyone!
+Haruka: During that event, when we reached those kids, I thought to myself...
+Haruka: I'm so glad that I became an idol again.
+Shizuku: Haruka...
+Haruka: Even now, you're all gathered here...cheering for me.
+Haruka: Despite my imperfections, these moments allow me to feel that I can keep going.
+Haruka: So... Thank you all very much!
+Miku (MMJ): Oh, KAITO! They're here!
+KAITO: Yes, thank goodness! Heeey!
+Len: Oh, Miku and KAITO are back. Then, let's get our special show started.
+Len: We're going to spread lots of hope to you all today!
+Haruka: Thanks, Len! Shall we, everyone?
+Minori: Hehe. What do you think their show's gonna be like?! I'm so excited!
+Airi: Oh, Minori, Shizuku, you brought your glow sticks, right?
+Shizuku: Of course! Huh? Wait, is this a pen...?
+Airi: What?! How'd you mistake that for a glow stick?!
+Haruka: Hehe.

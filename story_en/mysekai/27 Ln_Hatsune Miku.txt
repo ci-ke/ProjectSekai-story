@@ -1745,7 +1745,32 @@ Shiho: It'd be hard to manage the exact noodles and broth, but if any veggie ram
 Miku: Really? Maybe I'll ask her, then.
 
 
-209 7827:7280 Christmas Sleigh
+209 7777:7230 Cozy Hot Springs Outdoor Bath
+
+(Character: Hatsune Miku)
+
+Miku: Is it true you can dig a hole and a hot spring will come up?
+Miku: Saki was saying we might get one on the school grounds if we start digging and make a wish...
+Miku: Oh, so you can't just dig anywhere and expect to get one. Got it. I'll have to stop Saki.
+
+
+210 7778:7231 Cozy Hot Springs Footbath
+
+(Character: Hatsune Miku)
+
+Miku: This little pond is actually a bath?
+Miku: Huh... It's a bath just for your feet. That's fun.
+
+
+211 7779:7232 Cozy Hot Springs Fruit Milk
+
+(Character: Hatsune Miku)
+
+Miku: Ichika and the others were telling us these bottled drinks used to be part of school lunches.
+Miku: I don't know why or when that changed, but it's a little sad to think about something so familiar to people just vanishing over time.
+
+
+212 7827:7280 Christmas Sleigh
 
 (Character: Hatsune Miku)
 
@@ -1753,7 +1778,7 @@ Miku: I see you're all prepared for Christmas.
 Miku: We're planning to hold a party in SEKAI, ourselves. I just wish we could invite you, too.
 
 
-210 7838:7291 Christmas Tree
+213 7838:7291 Christmas Tree
 
 (Character: Hatsune Miku, Megurine Luka)
 
@@ -1765,7 +1790,7 @@ Luka: Oh, would you like a Christmas tree too, Miku?
 Miku: Huh?! I-I mean, you know, it's Christmas, after all. It'd be nice to have to get into the holiday spirit.
 
 
-211 8011:7464 Hello Kitty's Piano
+214 8011:7464 Hello Kitty's Piano
 
 (Character: Hatsune Miku)
 

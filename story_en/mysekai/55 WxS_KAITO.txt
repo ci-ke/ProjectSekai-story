@@ -2022,7 +2022,30 @@ Miku: Yeah, yeah! That's what I thought too!
 Miku: Hehehe. Then I'll be sure to talk to them lots and lots, so they can have plenty of fun too♪
 
 
-237 7835:7288 Christmas Presents
+237 7801:7254 Cozy Hot Springs Outdoor Bath
+
+(Character: KAITO)
+
+KAITO: What a beautiful open-air bath. Is this water coming directly from the source?
+
+
+238 7802:7255 Cozy Hot Springs Footbath
+
+(Character: KAITO)
+
+KAITO: For a moment I thought this might be a bath for plushies, but it's a footbath, isn't it?
+KAITO: Haha, I'm sorry. I can't help but use our own SEKAI as my reference for everything.
+
+
+239 7803:7256 Cozy Hot Springs Boiled Eggs
+
+(Character: KAITO)
+
+KAITO: Oh, you're boiling eggs in spring water... It's no wonder they call them hot spring eggs.
+KAITO: Hehe. I hope they come out deliciously gooey.
+
+
+240 7835:7288 Christmas Presents
 
 (Character: KAITO)
 
@@ -2031,7 +2054,7 @@ KAITO: Oh, or they might be presents to yourself, for how diligently you work.
 KAITO: That's right. You're always working so hard, so I hope you remember to reward yourself sometimes, too.
 
 
-238 7844:7297 Christmas Tree
+241 7844:7297 Christmas Tree
 
 (Character: Hatsune Miku, KAITO)
 

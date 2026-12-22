@@ -1954,14 +1954,37 @@ Emu: Really?! I'm happy and having fun talking with you!　
 Miku & Emu: Hehehe☆
 
 
-234 7820:7273 Christmas Sleigh
+234 7756:7209 Cozy Hot Springs Outdoor Bath
+
+(Character: Emu Otori)
+
+Emu: Wow, an open-air bath! That brings back memories.
+Emu: One of our lodges has a bath just like this one! Hehehe. My big sister and I used to swish our towels around in the water and make jellyfish!
+
+
+235 7757:7210 Cozy Hot Springs Barrel Tub
+
+(Character: Emu Otori)
+
+Emu: This bath smells all woody and nice☆ Hmm, is that hinoki cypress? Or hiba?
+
+
+236 7758:7211 Cozy Hot Springs Fruit Milk
+
+(Character: Emu Otori)
+
+Emu: Oh, bottled drinks! With the paper lid you pull off, like pop!♪
+Emu: I'm really good at that! If you can't get yours open, just let me know and I'll come pop it☆
+
+
+237 7820:7273 Christmas Sleigh
 
 (Character: Emu Otori)
 
 Emu: Wow, so many presents! Where are you going to deliver all these?
 
 
-235 7843:7296 Christmas Tree
+238 7843:7296 Christmas Tree
 
 (Character: Tsukasa Tenma, Emu Otori, Nene Kusanagi, Rui Kamishiro)
 
@@ -1973,7 +1996,7 @@ Rui: It's not terribly uncommon for houses to decorate their yards with Christma
 Tsukasa: Maybe not, but I expect it's on a different scale entirely...
 
 
-236 8009:7462 Cinnamoroll's Cafe Table
+239 8009:7462 Cinnamoroll's Cafe Table
 
 (Character: Emu Otori)
 

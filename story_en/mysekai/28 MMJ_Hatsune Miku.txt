@@ -1709,7 +1709,31 @@ Shizuku: The look on her face while eating was just the cutest thing. Every time
 Miku: Hehe. Shizuku, you really do love your sister!
 
 
-205 7829:7282 Christmas Presents
+205 7783:7236 Cozy Hot Springs Outdoor Bath
+
+(Character: Hatsune Miku)
+
+Miku: A hot spring is different from a regular hot bath, right? I wonder what makes it so different.
+
+
+206 7784:7237 Cozy Hot Springs Boiled Eggs
+
+(Character: Hatsune Miku)
+
+Miku: Oh, you're making hot spring eggs!
+Miku: Airi and the others said they got served these when they stayed at the inn their manager's family runs.
+Miku: I was interested in what they're like. Could I have one of these once they're ready?
+
+
+207 7785:7238 Cozy Hot Springs Barrel Tub
+
+(Character: Hatsune Miku)
+
+Miku: Wooden bathtubs are nice. You get to enjoy the nice relaxing scent of the wood along with the warm water.
+Miku: Oh, but be careful not to relax too much and doze off.
+
+
+208 7829:7282 Christmas Presents
 
 (Character: Hatsune Miku)
 
@@ -1717,7 +1741,7 @@ Miku: Are these all for Christmas? Hehe. Someone's ready for a party.
 Miku: I'll need to make sure I get everything set up with Rin and the others, so we can have a wonderful day too♪
 
 
-206 7840:7293 Christmas Tree
+209 7840:7293 Christmas Tree
 
 (Character: Hatsune Miku, Kagamine Rin)
 
@@ -1728,7 +1752,7 @@ Miku: A-All of them? Starting now? That might be a lot of work...
 Rin: But won't they look so pretty in red and green? Let's talk to KAITO about it when we get back!
 
 
-207 8012:7465 Hello Kitty's Piano
+210 8012:7465 Hello Kitty's Piano
 
 (Character: Hatsune Miku)
 

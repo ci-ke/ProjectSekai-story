@@ -1924,7 +1924,32 @@ Saki: True that♪ If only we had a three-person sofa, then we could all sit and
 Miku: That sounds nice, but wouldn't it be hard to chat with three of us in a line?
 
 
-228 7808:7261 Christmas Presents
+228 7720:7173 Cozy Hot Springs Outdoor Bath
+
+(Character: Saki Tenma)
+
+Saki: An... An... Open-air bath?!
+Saki: So basically, you can soak in a hot spring every single day! That's so nice! Now I wanna live here too!
+
+
+229 7721:7174 Cozy Hot Springs Footbath
+
+(Character: Saki Tenma)
+
+Saki: C-Could this be...a footbath?! Wh-What if we could use it too...haha...
+Saki: Huh? We really can?! Hooray! Hehehe, I'm putting my feet right in♪
+
+
+230 7722:7175 Cozy Hot Springs Fruit Milk
+
+(Character: Saki Tenma)
+
+Saki: Oh, are these for drinking after the bath?! It feels so good to slap your hand on your hip and chug one!
+Saki: Hehehe. Sometimes my brother and I do that at home still, with water or milk to rehydrate after a bath!
+Saki: It's the same stuff we always drink, but somehow it tastes way better that way! I guess it's because we're all refreshed after the bath?
+
+
+231 7808:7261 Christmas Presents
 
 (Character: Saki Tenma)
 
@@ -1932,7 +1957,7 @@ Saki: Huh, what's with all the presents?
 Saki: Wait, are we doing a gift exchange?! Oh, no! I didn't bring anything!
 
 
-229 7837:7290 Christmas Tree
+232 7837:7290 Christmas Tree
 
 (Character: Ichika Hoshino, Saki Tenma, Honami Mochizuki, Shiho Hinomori)
 
@@ -1945,7 +1970,7 @@ Saki: Yeah♪ The more the merrier for stuff like this!
 Honami: If we get the chance, it'd be nice to decorate with everyone next year.
 
 
-230 8006:7459 Pompompurin's Napping Tree
+233 8006:7459 Pompompurin's Napping Tree
 
 (Character: Saki Tenma)
 

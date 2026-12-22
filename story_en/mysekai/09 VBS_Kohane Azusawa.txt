@@ -2124,7 +2124,32 @@ Miku: Maybe it was her way of saying thank you.
 Kohane: Yeah, maybe. That would be nice.
 
 
-248 7815:7268 Christmas Presents
+248 7741:7194 Cozy Hot Springs Outdoor Bath
+
+(Character: Kohane Azusawa)
+
+Kohane: I always get so nervous when I get into the big bath at a traditional inn.
+Kohane: I'm afraid to lose my contacts, so I go in wearing glasses... But they cloud right up and I can barely see my own feet.
+Kohane: One time I started talking to someone I thought was my mom, but it was a total stranger... That was so embarrassing.
+
+
+249 7742:7195 Cozy Hot Springs Footbath
+
+(Character: Kohane Azusawa)
+
+Kohane: Wow, a footbath! How nice. They're so relaxing.
+
+
+250 7743:7196 Cozy Hot Springs Fruit Milk
+
+(Character: Kohane Azusawa)
+
+Kohane: Oh...! I used to be so bad at opening the lids on these.
+Kohane: But back then, I was so shy I couldn't even ask the people around me for help...
+Kohane: So I decided to get good at opening them myself, so I wouldn't have to talk to anyone. That's a funny thing to focus on, right?
+
+
+251 7815:7268 Christmas Presents
 
 (Character: Kohane Azusawa)
 
@@ -2132,7 +2157,7 @@ Kohane: I see you have your Christmas presents all ready.
 Kohane: I'd better get working on my presents for An and the others, too.
 
 
-249 7841:7294 Christmas Tree
+252 7841:7294 Christmas Tree
 
 (Character: Kohane Azusawa, An Shiraishi, Akito Shinonome, Toya Aoyagi)
 

@@ -2005,7 +2005,31 @@ Shizuku: The look on her face while eating was just the cutest thing. Every time
 Miku: Hehe. Shizuku, you really do love your sister!
 
 
-236 7814:7267 Christmas Presents
+236 7738:7191 Cozy Hot Springs Outdoor Bath
+
+(Character: Shizuku Hinomori)
+
+Shizuku: My, what a big open-air bath. I'd love to have a soak in here with everyone.
+
+
+237 7739:7192 Cozy Hot Springs Footbath
+
+(Character: Shizuku Hinomori)
+
+Shizuku: Oh, it's a footbath.
+Shizuku: If it weren't steaming, I would've mistaken it for a tiny pond.
+
+
+238 7740:7193 Cozy Hot Springs Barrel Tub
+
+(Character: Shizuku Hinomori)
+
+Shizuku: How nostalgic... My family stayed at a traditional inn once when I was younger, and they had a bath like this.
+Shizuku: I wanted to get in together with Shii, but she argued that all the water would spill out, and wouldn't let me in...
+Shizuku: Oh... Do you think maybe she was just being shy?
+
+
+239 7814:7267 Christmas Presents
 
 (Character: Shizuku Hinomori)
 
@@ -2014,7 +2038,7 @@ Shizuku: Hehe. I've prepared some for my family, for my groupmates and for every
 Shizuku: I picked each one out carefully, so I'm looking forward to giving them.
 
 
-237 7839:7292 Christmas Tree
+240 7839:7292 Christmas Tree
 
 (Character: Minori Hanasato, Haruka Kiritani, Airi Momoi, Shizuku Hinomori)
 

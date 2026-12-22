@@ -2013,7 +2013,28 @@ Honami: Next time we come to visit, I'm thinking of bringing lunch for us all to
 Miku: I see. I hope our host likes it.
 
 
-247 7809:7262 Christmas Presents
+247 7723:7176 Cozy Hot Springs Outdoor Bath
+
+(Character: Honami Mochizuki)
+
+Honami: Wow, what a wonderful bath! I'm sure a long soak in this would just melt away any amount of fatigue.
+
+
+248 7724:7177 Cozy Hot Springs Boiled Eggs
+
+(Character: Honami Mochizuki)
+
+Honami: Are you making hot spring eggs? I've only seen them in photos from resort towns. They look tasty.
+
+
+249 7725:7178 Cozy Hot Springs Barrel Tub
+
+(Character: Honami Mochizuki)
+
+Honami: Baths like this have a faint woody scent. I find it very relaxing.
+
+
+250 7809:7262 Christmas Presents
 
 (Character: Honami Mochizuki)
 
@@ -2021,7 +2042,7 @@ Honami: Look at all these presents. Are you preparing for Christmas?
 Honami: Hehe. I hope they make it to the people they're meant for.
 
 
-248 7837:7290 Christmas Tree
+251 7837:7290 Christmas Tree
 
 (Character: Ichika Hoshino, Saki Tenma, Honami Mochizuki, Shiho Hinomori)
 

@@ -1695,7 +1695,31 @@ Rui: And the audience could move to different areas along with the cast, immersi
 Miku: Whoa...! That sounds super fun! Now I really want to do a show like that♪
 
 
-202 7834:7287 Christmas Sleigh
+202 7798:7251 Cozy Hot Springs Outdoor Bath
+
+(Character: Hatsune Miku)
+
+Miku: Wow, wow! What a big bath! It's like a pool☆
+Miku: Oh, but wait, you're not supposed to swim in the bath! It's so big and wide, though... That's too bad...
+
+
+203 7799:7252 Cozy Hot Springs Barrel Tub
+
+(Character: Hatsune Miku)
+
+Miku: Ooh, this bath is made of wood! It smells so nice♪
+Miku: Hehehe. If I got in here, would I smell all nice and woody too?
+
+
+204 7800:7253 Cozy Hot Springs Fruit Milk
+
+(Character: Hatsune Miku)
+
+Miku: Oh, I know these! Tsukasa says these are really tasty right after a bath!
+Miku: Maybe I'll take a bath right now♪ Then I can get out and have a really tasty drink!
+
+
+205 7834:7287 Christmas Sleigh
 
 (Character: Hatsune Miku)
 
@@ -1703,7 +1727,7 @@ Miku: Ding ding di-ding go the pretty bells♪ Happy bright Christmas♪
 Miku: Huh, my song? The singing flowers from our SEKAI were singing it! Isn't it fun? That's why I'm singing it too☆
 
 
-203 7844:7297 Christmas Tree
+206 7844:7297 Christmas Tree
 
 (Character: Hatsune Miku, KAITO)
 
@@ -1715,7 +1739,7 @@ KAITO: Hehe. That sounds fun, but then you would have to stay up in the tree and
 Miku: Ah! No, I don't want that! I want to eat cake with everyone!
 
 
-204 8014:7467 Hello Kitty's Piano
+207 8014:7467 Hello Kitty's Piano
 
 (Character: Hatsune Miku)
 

@@ -1981,7 +1981,29 @@ Miku: Bzzt! The right answer is that my fun radar is going blip blip blip becaus
 Nene: I see. When you put it that way, I sort of get it, and sort of don't...
 
 
-240 7821:7274 Christmas Presents
+240 7759:7212 Cozy Hot Springs Outdoor Bath
+
+(Character: Nene Kusanagi)
+
+Nene: An open-air bath, huh. It looks really nice, but...
+Nene: Big baths like this are hard to relax in somehow. Do other people not feel that way?
+
+
+241 7760:7213 Cozy Hot Springs Footbath
+
+(Character: Nene Kusanagi)
+
+Nene: Footbaths are nice. They're like kotatsus... Once you get in, you don't want to leave.
+
+
+242 7761:7214 Cozy Hot Springs Barrel Tub
+
+(Character: Nene Kusanagi)
+
+Nene: Oh, sometimes you see barrel baths like this at traditional inns. They're kind of rare, so it almost feels a bit special to get in one.
+
+
+243 7821:7274 Christmas Presents
 
 (Character: Nene Kusanagi)
 
@@ -1990,7 +2012,7 @@ Nene: I've got mine ready for Emu and the others, but not this many...
 Nene: Let's both have a good Christmas, okay?
 
 
-241 7843:7296 Christmas Tree
+244 7843:7296 Christmas Tree
 
 (Character: Tsukasa Tenma, Emu Otori, Nene Kusanagi, Rui Kamishiro)
 

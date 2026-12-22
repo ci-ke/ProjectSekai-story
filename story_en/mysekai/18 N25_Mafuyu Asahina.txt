@@ -1976,7 +1976,31 @@ Mafuyu: We explored a maze and played a video game together... Things were very 
 Mafuyu: But I didn't dislike it.
 
 
-236 7824:7277 Christmas Presents
+236 7768:7221 Cozy Hot Springs Outdoor Bath
+
+(Character: Mafuyu Asahina)
+
+Mafuyu: The inn we stayed at for our school trip? Yes, it had an open-air bath.
+Mafuyu: It was the same water as the baths indoors... But it felt a little nicer outdoors, I think.
+
+
+237 7769:7222 Cozy Hot Springs Boiled Eggs
+
+(Character: Mafuyu Asahina)
+
+Mafuyu: Some hot spring resort towns make boiled eggs like this. I have no idea if they're any good, though.
+
+
+238 7770:7223 Cozy Hot Springs Barrel Tub
+
+(Character: Mafuyu Asahina)
+
+Mafuyu: Supposedly the wood used for baths like this has to have a number of special qualities.
+Mafuyu: Resistance to rotting, for one, and strength and ease of reinforcement. Also, appearance and relaxing effect.
+Mafuyu: No, I wouldn't say I'm that familiar with the topic. There was a presentation on it at the inn we stayed at for our school trip, and I happened to recall it.
+
+
+239 7824:7277 Christmas Presents
 
 (Character: Mafuyu Asahina)
 
@@ -1985,7 +2009,7 @@ Mafuyu: Mizuki said we ought to throw a party, so I've prepared some too.
 Mafuyu: I wonder if Kanade realizes it's almost Christmas. I'll ask her later.
 
 
-237 7845:7298 Christmas Tree
+240 7845:7298 Christmas Tree
 
 (Character: Kanade Yoisaki, Mafuyu Asahina, Ena Shinonome, Mizuki Akiyama)
 

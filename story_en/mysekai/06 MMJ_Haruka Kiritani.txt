@@ -1998,7 +1998,33 @@ Miku: The way the host's feelings take shape and gradually breathe life into thi
 Haruka: I agree. Every time I visit, I also look forward to seeing what's new.
 
 
-239 7812:7265 Christmas Presents
+239 7732:7185 Cozy Hot Springs Outdoor Bath
+
+(Character: Haruka Kiritani)
+
+Haruka: An open-air bath... When we were on tours around the country, we'd sometimes stay at traditional inns that had these.
+Haruka: But we couldn't have the regular customers see us, you know? So we'd either stay at places where we could reserve the baths just for us, or go in very late at night.
+Haruka: Oh, there was this one time we snuck out. We put on wigs and thick glasses and went into an open-air bath during the day... But we were so worried about getting caught that we couldn't enjoy it at all.
+
+
+240 7733:7186 Cozy Hot Springs Footbath
+
+(Character: Haruka Kiritani)
+
+Haruka: Is this a footbath? I don't suppose we could also...
+Haruka: Huh? Are you sure?
+Haruka: Thank you! In that case, I'll give it a try right now.
+
+
+241 7734:7187 Cozy Hot Springs Boiled Eggs
+
+(Character: Haruka Kiritani)
+
+Haruka: Oh, are you making hot spring eggs?
+Haruka: That's amazing. I didn't expect to get the full hot spring resort experience in SEKAI.
+
+
+242 7812:7265 Christmas Presents
 
 (Character: Haruka Kiritani)
 
@@ -2006,7 +2032,7 @@ Haruka: Are these presents for Christmas? Hehe, someone's well-prepared.
 Haruka: We have a stream planned for Christmas, ourselves. Tune in if you get the chance. I'm sure you'll enjoy it.
 
 
-240 7839:7292 Christmas Tree
+243 7839:7292 Christmas Tree
 
 (Character: Minori Hanasato, Haruka Kiritani, Airi Momoi, Shizuku Hinomori)
 

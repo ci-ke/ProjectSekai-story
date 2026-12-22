@@ -2061,14 +2061,37 @@ An: Wait, no, don't say that! Let's sing! Just lemme take a quick break, then I'
 Miku: Really? Well, make sure you rest properly first.
 
 
-237 7816:7269 Christmas Sleigh
+237 7744:7197 Cozy Hot Springs Outdoor Bath
+
+(Character: An Shiraishi)
+
+An: An open-air bath?! No way! Lucky you, you get to go to a hot spring whenever you want.
+An: Now I wanna go to a hot spring too. I'll buy some bath stuff later.
+
+
+238 7745:7198 Cozy Hot Springs Boiled Eggs
+
+(Character: An Shiraishi)
+
+An: You're boiling eggs in the spring water! That's such a resort-town thing to do. I love it!
+
+
+239 7746:7199 Cozy Hot Springs Barrel Tub
+
+(Character: An Shiraishi)
+
+An: Oh, you've got one of these tubs! The kind where you get in and the water overflows everywhere!
+An: That's when you know you're really at the hot spring.
+
+
+240 7816:7269 Christmas Sleigh
 
 (Character: An Shiraishi)
 
 An: With all these presents piled up, this looks just like Santa Claus's sleigh!
 
 
-238 7841:7294 Christmas Tree
+241 7841:7294 Christmas Tree
 
 (Character: Kohane Azusawa, An Shiraishi, Akito Shinonome, Toya Aoyagi)
 

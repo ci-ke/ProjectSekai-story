@@ -1870,7 +1870,32 @@ Shiho: It'd be hard to manage the exact noodles and broth, but if any veggie ram
 Miku: Really? Maybe I'll ask her, then.
 
 
-227 7810:7263 Christmas Sleigh
+227 7726:7179 Cozy Hot Springs Outdoor Bath
+
+(Character: Shiho Hinomori)
+
+Shiho: You know, with everything I've seen you make, I thought you couldn't surprise me anymore...
+Shiho: But seriously, an open-air bath? Come on. Actually, where are you even drawing the hot water from?
+
+
+228 7727:7180 Cozy Hot Springs Footbath
+
+(Character: Shiho Hinomori)
+
+Shiho: A footbath, huh. Nice. Looks like it'd feel good.
+Shiho: Huh, we can use it? Thanks, but I really couldn't... Come on, don't give me those puppy dog eyes.
+Shiho: Fine, alright. Since you're kind enough to offer, I'll try it out.
+
+
+229 7728:7181 Cozy Hot Springs Barrel Tub
+
+(Character: Shiho Hinomori)
+
+Shiho: With bathtubs like this, the water tends to overflow when you get in, huh.
+Shiho: I get that's part of the appeal in some ways, but it feels like a waste to me.
+
+
+230 7810:7263 Christmas Sleigh
 
 (Character: Shiho Hinomori)
 
@@ -1878,7 +1903,7 @@ Shiho: This sleigh and the presents, are they all just decoration? Pretty elabor
 Shiho: Nothing wrong with that, though. It's Christmasy.
 
 
-228 7837:7290 Christmas Tree
+231 7837:7290 Christmas Tree
 
 (Character: Ichika Hoshino, Saki Tenma, Honami Mochizuki, Shiho Hinomori)
 
@@ -1889,3 +1914,11 @@ Ichika: And it's such a big tree, too. It must have been hard work to carry it h
 Shiho: You should have said something. We would've been happy to help.
 Saki: Yeah♪ The more the merrier for stuff like this!
 Honami: If we get the chance, it'd be nice to decorate with everyone next year.
+
+
+232 7861:7314 Shiho's Birthday Chair
+
+(Character: Shiho Hinomori)
+
+Shiho: I was thinking you had a pretty intense chair set up... Did you make this specially for today too?
+Shiho: If you made it for me, I guess I can't not sit in it.

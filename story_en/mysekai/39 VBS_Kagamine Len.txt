@@ -2108,7 +2108,31 @@ Miku: Well, it wouldn't since it's not a cafe.
 Len: Hahaha, of course.
 
 
-244 7832:7285 Christmas Sleigh
+244 7792:7245 Cozy Hot Springs Outdoor Bath
+
+(Character: Kagamine Len)
+
+Len: Wh-Whoa! It's a real open-air bath!
+Len: That's so nice. It feels really luxurious and special, and no one will get mad at you if you decide to swim in your own bath either.
+
+
+245 7793:7246 Cozy Hot Springs Boiled Eggs
+
+(Character: Kagamine Len)
+
+Len: I know these! Hot spring eggs, right?
+Len: I hear they're really melty and runny, but how do they compare to soft-boiled eggs?
+
+
+246 7794:7247 Cozy Hot Springs Fruit Milk
+
+(Character: Kagamine Len)
+
+Len: I just had one of these earlier. It's fun to pull the lid off with that nice pop sound, isn't it?
+Len: I think I heard there's a special tool to do that, too. I wonder what it's like to use.
+
+
+247 7832:7285 Christmas Sleigh
 
 (Character: Kagamine Len)
 
@@ -2117,7 +2141,7 @@ Len: Huh? You're putting it away after Christmas?
 Len: Aw, no, c'mon! Let's keep it out until winter ends! That way we can ride on it if it snows!
 
 
-245 7842:7295 Christmas Tree
+248 7842:7295 Christmas Tree
 
 (Character: Hatsune Miku, Kagamine Len, MEIKO)
 
@@ -2127,3 +2151,11 @@ MEIKO: That's true. If you want a tree as big as this one, I suppose we could pa
 Miku: Decorate a building? That sounds really hard.
 Len: But it would be super fun! Let's go back right now and ask everyone about it!
 MEIKO: Hehe, okay then. Just be careful not to overdo it.
+
+
+249 7848:7301 Len's Anniversary Chair
+
+(Character: Kagamine Len)
+
+Len: Huh?! This awesome chair is just for me?!
+Len: Woohoo! Don't mind if I take a seat!

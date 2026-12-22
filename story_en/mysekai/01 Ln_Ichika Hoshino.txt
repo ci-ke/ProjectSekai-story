@@ -2013,14 +2013,39 @@ Ichika: Hehe. Just like earlier, right? When you went "Hey, this wasn't here bef
 Miku: R-Really? That's kind of embarrassing...
 
 
-244 7807:7260 Christmas Sleigh
+244 7717:7170 Cozy Hot Springs Outdoor Bath
+
+(Character: Ichika Hoshino)
+
+Ichika: Wow! This is an open-air bath, right?
+Ichika: I don't really like hot springs as much as others, but seeing that you have your own open-air bath has me feeling a little envious.
+
+
+245 7718:7171 Cozy Hot Springs Footbath
+
+(Character: Ichika Hoshino)
+
+Ichika: You have a footbath? That's so nice...
+Ichika: This looks just perfect for relaxing when you've been on your feet all day.
+
+
+246 7719:7172 Cozy Hot Springs Fruit Milk
+
+(Character: Ichika Hoshino)
+
+Ichika: It feels rare to see milk in glass bottles. I think they normally have them in public bathhouses or traditional inns.
+Ichika: I bet Saki loves these. I can just picture her with her hand on her hip, excited to chug a full bottle after a bath.
+Ichika: Huh? Me? I don't dislike fruit milk or anything, but it'd be a little embarrassing to pose while drinking it...
+
+
+247 7807:7260 Christmas Sleigh
 
 (Character: Ichika Hoshino)
 
 Ichika: There are so many presents on this sleigh. What's inside them? Hmm... Toys?
 
 
-245 7837:7290 Christmas Tree
+248 7837:7290 Christmas Tree
 
 (Character: Ichika Hoshino, Saki Tenma, Honami Mochizuki, Shiho Hinomori)
 
